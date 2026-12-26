@@ -1,0 +1,81 @@
+[site]
+title = "Xiaoqi Liu"
+description = "Xiaoqi Liu (刘小奇) is a Ph.D. student in Computer Science at the University of Illinois Chicago, working on system security, in particular trusted execution environments and oblivious algorithms."
+favicon = "/favicon.svg"
+last_updated = "December 2026"
+# Visitor map, see README.md. Code of the GoatCounter site, e.g. "abc" for abc.goatcounter.com, and a token that can only
+# read the statistics. Everybody can see this token. Blank: visits are not counted, and the site has no map.
+goatcounter = ""
+goatcounter_token = ""
+
+[author]
+name = "Xiaoqi Liu"
+title = "Ph.D. Student"
+institution = "University of Illinois Chicago"
+avatar = "/photo.jpg"
+
+[social]
+# Leave a line blank or delete it to hide the icon
+email = "xliu276@uic.edu"
+google_scholar = "https://scholar.google.com/citations?user=DZuHznwAAAAJ"
+orcid = "https://orcid.org/0009-0006-9183-0676"
+github = "https://github.com/xiaoqi-liu-cs"
+linkedin = "https://www.linkedin.com/in/xiaoqi-liu/"
+
+# Pages of co-authors. Their names in the lists of papers link to these pages.
+[coauthors]
+"Xiaoguang Wang" = "https://xiaoguang.wang/"
+"Anrin Chakraborti" = "https://anrinch.github.io/"
+"Thanana Nuchkrua" = "https://thanana.github.io/"
+"Guillermo Morales-Luna" = "https://scholar.google.com/citations?user=YXDir_kAAAAJ"
+"Khadga Jung Karki" = "https://scholar.google.com/citations?user=txPZAq0AAAAJ"
+
+[features]
+enable_likes = false
+enable_one_page_mode = false
+
+[i18n]
+enabled = true
+locales = ["en", "zh"]
+default_locale = "en"
+# "fixed": every visitor starts with fixed_locale. "auto": follow the language of the browser.
+mode = "fixed"
+fixed_locale = "en"
+# Remember the language a visitor picked
+persist = true
+# Show the language switcher in the top right corner
+switcher = true
+
+[i18n.labels]
+en = "English"
+zh = "中文"
+
+[[navigation]]
+title = "About"
+type = "page"
+target = "about"
+href = "/"
+
+[[navigation]]
+title = "Research"
+type = "page"
+target = "research"
+href = "/research"
+
+[[navigation]]
+title = "Publications"
+type = "page"
+target = "publications"
+href = "/publications"
+
+[[navigation]]
+title = "Teaching"
+type = "page"
+target = "teaching"
+href = "/teaching"
+
+[[navigation]]
+title = "CV"
+type = "page"
+target = "cv"
+href = "/cv"

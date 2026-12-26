@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="358" viewBox="0 0 600 358" font-family="Inter, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', Helvetica, Arial, sans-serif">
+<g transform="translate(190 7) scale(0.8333333333333334)" fill="none" stroke="#1e293b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"/><circle cx="12" cy="12" r="3"/></g>
+<text x="300" y="22" font-size="15" font-weight="600" fill="#1e293b" text-anchor="middle">What the attacker sees</text>
+<rect x="1" y="38" width="293" height="286" rx="12" fill="white" stroke="#dbe3ee" stroke-width="1.5"/>
+<text x="147" y="65" font-size="16" font-weight="600" fill="#1e293b" text-anchor="middle">Ordinary program</text>
+<text x="147" y="86" font-size="13" font-weight="400" fill="#64748b" text-anchor="middle">accesses one counter per patient</text>
+<text x="192" y="114" font-size="13" font-weight="400" fill="#64748b" text-anchor="middle">counters in memory</text>
+<rect x="11" y="120" width="273" height="36" rx="8" fill="#fff7ed" stroke="#d97706" stroke-width="1.5"/>
+<text x="23" y="143" font-size="14" font-weight="400" fill="#1e293b" text-anchor="start">Patient 1</text>
+<rect x="106" y="126" width="53" height="24" rx="6" fill="#1f5fa8"/>
+<rect x="165" y="126" width="53" height="24" rx="6" fill="#e8edf4"/>
+<rect x="224" y="126" width="53" height="24" rx="6" fill="#e8edf4"/>
+<text x="23" y="181" font-size="14" font-weight="400" fill="#1e293b" text-anchor="start">Patient 2</text>
+<rect x="106" y="164" width="53" height="24" rx="6" fill="#e8edf4"/>
+<rect x="165" y="164" width="53" height="24" rx="6" fill="#e8edf4"/>
+<rect x="224" y="164" width="53" height="24" rx="6" fill="#1f5fa8"/>
+<rect x="11" y="196" width="273" height="36" rx="8" fill="#fff7ed" stroke="#d97706" stroke-width="1.5"/>
+<text x="23" y="219" font-size="14" font-weight="400" fill="#1e293b" text-anchor="start">Patient 3</text>
+<rect x="106" y="202" width="53" height="24" rx="6" fill="#1f5fa8"/>
+<rect x="165" y="202" width="53" height="24" rx="6" fill="#e8edf4"/>
+<rect x="224" y="202" width="53" height="24" rx="6" fill="#e8edf4"/>
+<text x="23" y="257" font-size="14" font-weight="400" fill="#1e293b" text-anchor="start">Patient 4</text>
+<rect x="106" y="240" width="53" height="24" rx="6" fill="#e8edf4"/>
+<rect x="165" y="240" width="53" height="24" rx="6" fill="#1f5fa8"/>
+<rect x="224" y="240" width="53" height="24" rx="6" fill="#e8edf4"/>
+<text x="147" y="304" font-size="15" font-weight="600" fill="#b45309" text-anchor="middle">Patients 1 and 3: same disease</text>
+<rect x="306" y="38" width="293" height="286" rx="12" fill="white" stroke="#dbe3ee" stroke-width="1.5"/>
+<text x="452" y="65" font-size="16" font-weight="600" fill="#1e293b" text-anchor="middle">Oblivious program</text>
+<text x="452" y="86" font-size="13" font-weight="400" fill="#64748b" text-anchor="middle">accesses all counters per patient</text>
+<text x="497" y="114" font-size="13" font-weight="400" fill="#64748b" text-anchor="middle">counters in memory</text>
+<text x="328" y="143" font-size="14" font-weight="400" fill="#1e293b" text-anchor="start">Patient 1</text>
+<rect x="411" y="126" width="53" height="24" rx="6" fill="#1f5fa8"/>
+<rect x="470" y="126" width="53" height="24" rx="6" fill="#1f5fa8"/>
+<rect x="529" y="126" width="53" height="24" rx="6" fill="#1f5fa8"/>
+<text x="328" y="181" font-size="14" font-weight="400" fill="#1e293b" text-anchor="start">Patient 2</text>
+<rect x="411" y="164" width="53" height="24" rx="6" fill="#1f5fa8"/>
+<rect x="470" y="164" width="53" height="24" rx="6" fill="#1f5fa8"/>
+<rect x="529" y="164" width="53" height="24" rx="6" fill="#1f5fa8"/>
+<text x="328" y="219" font-size="14" font-weight="400" fill="#1e293b" text-anchor="start">Patient 3</text>
+<rect x="411" y="202" width="53" height="24" rx="6" fill="#1f5fa8"/>
+<rect x="470" y="202" width="53" height="24" rx="6" fill="#1f5fa8"/>
+<rect x="529" y="202" width="53" height="24" rx="6" fill="#1f5fa8"/>
+<text x="328" y="257" font-size="14" font-weight="400" fill="#1e293b" text-anchor="start">Patient 4</text>
+<rect x="411" y="240" width="53" height="24" rx="6" fill="#1f5fa8"/>
+<rect x="470" y="240" width="53" height="24" rx="6" fill="#1f5fa8"/>
+<rect x="529" y="240" width="53" height="24" rx="6" fill="#1f5fa8"/>
+<text x="452" y="304" font-size="15" font-weight="600" fill="#047857" text-anchor="middle">All patients look the same</text>
+<rect x="200" y="338" width="20" height="12" rx="3" fill="#1f5fa8"/>
+<text x="226" y="349" font-size="13" font-weight="400" fill="#64748b" text-anchor="start">accessed</text>
+<rect x="296" y="338" width="20" height="12" rx="3" fill="#e8edf4"/>
+<text x="322" y="349" font-size="13" font-weight="400" fill="#64748b" text-anchor="start">not accessed</text>
+</svg>

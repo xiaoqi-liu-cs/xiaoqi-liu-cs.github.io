@@ -1,0 +1,4 @@
+type = "publication"
+title = "Publications"
+description = "* Corresponding author. CCF: list of the China Computer Federation (2026). CORE: ICORE2026 conference ranking. JCR: quartile in the Journal Citation Reports."
+source = "publications.bib"

@@ -1,0 +1,25 @@
+type = "card"
+title = "Teaching"
+
+[[items]]
+title = "Teaching Assistant"
+subtitle = "University of Illinois Chicago"
+date = "Fall 2025"
+content = """
+- CS 488 Introduction to Cryptography
+
+I held office hours, designed homework problems, and graded assignments and exams.
+"""
+
+[[items]]
+title = "Undergraduate Teaching Assistant"
+subtitle = "Guangdong Technion – Israel Institute of Technology (GTIIT)"
+date = "2024 – 2025"
+content = """
+- Introduction to Numerical Analysis, Spring 2025
+- Introduction to Computing with Python, Winter 2024 and Spring 2025
+- Introduction to Computer Science M, Winter 2024
+- Pre-Academic Mathematics, Summer 2024
+
+I helped students during tutorials and office hours, and held seminars on study techniques, exam preparation, and career planning.
+"""

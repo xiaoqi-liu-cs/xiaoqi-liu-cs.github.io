@@ -1,0 +1,7 @@
+Hello! My name is Xiaoqi Liu (刘小奇), and Xiaoqi means “a little curious” in Chinese. If you know Xiaomi, my name is easy to pronounce: “Xiao” plus “chee”. I also have an English name, Chilling, which I chose because it sounds close to my Chinese name.
+
+I am a second-year Ph.D. student in [Computer Science](https://cs.uic.edu/) at the [University of Illinois Chicago (UIC)](https://www.uic.edu/), advised by Prof. [Anrin Chakraborti](https://anrinch.github.io/). My research is about **how to compute on a machine that we do not trust, without letting it learn our data**. I mainly work on trusted execution environments (TEEs) and oblivious algorithms, and you can read more about them on the [Research](/research/) page. I expect to graduate in May 2030, and I am looking for a research internship for summer 2027.
+
+Before joining UIC, I received my B.S. in mathematics from [Technion](https://www.technion.ac.il/en/) and [Guangdong Technion (GTIIT)](https://www.gtiit.edu.cn/en/), where I worked on cryptography with Prof. [Guillermo Morales-Luna](https://scholar.google.com/citations?user=YXDir_kAAAAJ) and on optics with Prof. [Khadga J. Karki](https://scholar.google.com/citations?user=txPZAq0AAAAJ). I admire the elegance of mathematics, and I enjoy turning it into systems that people can really use.
+
+I am always happy to meet new people. Please feel free to email me about research, or just to say hello. Thank you for visiting my website!

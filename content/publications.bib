@@ -1,0 +1,65 @@
+% The site shows the papers sorted by year. These fields are for the site only and do not appear in the BibTeX it shows:
+%   selected   {true}: the paper appears on the home page
+%   preview    picture on the left of the paper, a file in public/papers/
+%   summary    Markdown file with the summary for the home page
+%   venue      text to show instead of the journal and the year. The home page shortens "Long Name (ABC), 2027" to "ABC 2027".
+%   ranks      tags after the venue, separated by commas. Conferences: CCF and CORE. Journals: JCR quartile.
+%              Red: CCF-A, CORE A*. Blue: CCF-B, CORE A, JCR Q1. Green: CCF-C, CORE B, JCR Q2.
+%   category   {conference}: counts as a conference paper, although its BibTeX type is article (VLDB papers)
+%   arxiv      arXiv number, for the arXiv and PDF buttons
+%   code       link of the Code button
+%   artifact   link of the Artifact button
+% A * after the name of an author marks the corresponding author. The site shows it, but the BibTeX does not.
+
+@article{liu2027rya,
+  selected = {true},
+  category = {conference},
+  preview  = {rya-preview.png},
+  summary  = {rya.md},
+  venue    = {International Conference on Very Large Data Bases (VLDB), 2027, to appear},
+  ranks    = {CCF-A, CORE A*},
+  arxiv    = {2612.29679},
+  code     = {https://github.com/xiaoqi-liu-cs/Rya},
+  artifact = {https://zenodo.org/records/25337610},
+  author   = {Liu, Xiaoqi and Wang, Xiaoguang and Chakraborti, Anrin*},
+  title    = {Rya: Doubly Oblivious Distributed Data Analytics},
+  journal  = {Proceedings of the VLDB Endowment},
+  year     = {2027},
+  note     = {To appear. arXiv:2612.29679}
+}
+
+@article{nuchkrua2026robust,
+  preview  = {filtering.png},
+  ranks    = {JCR Q2},
+  author   = {Nuchkrua, Thanana and Liu, Xiaoqi and Boonto, Sudchai*},
+  title    = {Robust Cognitive--Flexible Filtering Under Noisy Innovation Scores},
+  journal  = {IEEE Signal Processing Letters},
+  volume   = {33},
+  pages    = {4036--4040},
+  year     = {2026},
+  doi      = {10.1109/LSP.2026.3737379}
+}
+
+@article{liu2025chebyshev,
+  preview  = {chebyshev.svg},
+  ranks    = {JCR Q2},
+  code     = {https://github.com/ChillingLiu/Chebyshev-Polynomial-based-Cryptosystem},
+  author   = {Liu, Xiaoqi and Morales-Luna, Guillermo*},
+  title    = {On the Effectiveness of a Common Attack to {Chebyshev} Chaotic Encryption Scheme},
+  journal  = {Cryptography},
+  volume   = {9},
+  number   = {1},
+  pages    = {10},
+  year     = {2025},
+  doi      = {10.3390/cryptography9010010}
+}
+
+@article{wang2023inoperando,
+  preview  = {photocurrents.png},
+  ranks    = {JCR Q1},
+  author   = {Wang, Chuanliang and Cai, Jinyang and Liu, Xiaoqi and Chen, Chunfeng and Chen, Xiaoke and Karki, Khadga Jung*},
+  title    = {In Operando Quantification of Single and Multiphoton Photocurrents in {GaP} and {InGaN} Photodetectors with Phase-Modulated Femtosecond Light Pulses},
+  journal  = {ACS Photonics},
+  year     = {2023},
+  doi      = {10.1021/acsphotonics.2c01851}
+}

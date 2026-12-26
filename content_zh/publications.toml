@@ -1,0 +1,4 @@
+type = "publication"
+title = "论文"
+description = "* 通讯作者。CCF：中国计算机学会推荐目录（2026）。CORE：ICORE2026 会议排名。JCR：期刊引证报告分区。"
+source = "publications.bib"

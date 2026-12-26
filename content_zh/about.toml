@@ -1,0 +1,35 @@
+type = "about"
+title = "关于我"
+
+[profile]
+research_interests = [
+  "可信执行环境",
+  "不经意算法",
+  "侧信道防护",
+  "分布式系统"
+]
+
+[[sections]]
+id = "about"
+type = "markdown"
+source = "bio.md"
+title = "关于我"
+
+[[sections]]
+id = "news"
+type = "list"
+title = "动态"
+source = "news.toml"
+
+[[sections]]
+id = "featured_publications"
+type = "publications"
+title = "代表论文"
+filter = "selected"
+limit = 5
+
+[[sections]]
+id = "education"
+type = "list"
+title = "教育背景"
+source = "education.toml"
