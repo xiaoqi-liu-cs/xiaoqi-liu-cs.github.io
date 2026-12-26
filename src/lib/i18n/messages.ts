@@ -11,16 +11,10 @@ export interface LocaleMessages {
   };
   profile: {
     email: string;
-    location: string;
-    workAddress: string;
     click: string;
-    googleMap: string;
     send: string;
     sendEmail: string;
     researchInterests: string;
-    like: string;
-    liked: string;
-    thanks: string;
   };
   home: {
     about: string;
@@ -69,16 +63,10 @@ const en: LocaleMessages = {
   },
   profile: {
     email: 'Email',
-    location: 'Location',
-    workAddress: 'Work Address',
     click: 'Click',
-    googleMap: 'Google Map',
     send: 'Send',
     sendEmail: 'Send Email',
     researchInterests: 'Research Interests',
-    like: 'Like',
-    liked: 'Liked',
-    thanks: 'Thanks!',
   },
   home: {
     about: 'About',
@@ -127,16 +115,10 @@ const zh: LocaleMessages = {
   },
   profile: {
     email: '邮箱',
-    location: '地址',
-    workAddress: '办公地址',
     click: '点击',
-    googleMap: '谷歌地图',
     send: '发送',
     sendEmail: '发送邮件',
     researchInterests: '研究兴趣',
-    like: '点赞',
-    liked: '已点赞',
-    thanks: '感谢支持！',
   },
   home: {
     about: '关于我',

@@ -7,13 +7,6 @@ const nextConfig: NextConfig = {
     unoptimized: true,
   },
   devIndicators: false,
-  webpack: (config) => {
-    config.module.rules.push({
-      test: /\.bib$/,
-      type: 'asset/source',
-    });
-    return config;
-  },
 };
 
 // Expose basePath to components so that files in public/ resolve under it

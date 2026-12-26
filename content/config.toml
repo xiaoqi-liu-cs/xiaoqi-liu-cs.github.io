@@ -30,10 +30,6 @@ linkedin = "https://www.linkedin.com/in/xiaoqi-liu/"
 "Guillermo Morales-Luna" = "https://scholar.google.com/citations?user=YXDir_kAAAAJ"
 "Khadga Jung Karki" = "https://scholar.google.com/citations?user=txPZAq0AAAAJ"
 
-[features]
-enable_likes = false
-enable_one_page_mode = false
-
 [i18n]
 enabled = true
 locales = ["en", "zh"]

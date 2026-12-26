@@ -8,7 +8,6 @@ import { withBasePath } from '@/lib/utils';
 interface TextPageProps {
     config: TextPageConfig;
     content: string;
-    embedded?: boolean;
 }
 
 // Splits the path of a picture and its size, which getMarkdownContent has added
@@ -17,15 +16,15 @@ function pictureProps(path: string) {
     return { src: withBasePath(src), width, height };
 }
 
-export default function TextPage({ config, content, embedded = false }: TextPageProps) {
+export default function TextPage({ config, content }: TextPageProps) {
     return (
         <div
-            className={`animate-fade-up ${embedded ? "" : "max-w-3xl mx-auto"}`}
+            className="animate-fade-up max-w-3xl mx-auto"
             style={{ animationDelay: '0.4s' }}
         >
-            <h1 className={`${embedded ? "text-2xl" : "text-4xl"} font-serif font-bold text-primary mb-4`}>{config.title}</h1>
+            <h1 className="text-4xl font-serif font-bold text-primary mb-4">{config.title}</h1>
             {config.description && (
-                <p className={`${embedded ? "text-base" : "text-lg"} text-neutral-600 dark:text-neutral-500 mb-8 max-w-2xl`}>
+                <p className="text-lg text-neutral-600 dark:text-neutral-500 mb-8 max-w-2xl">
                     {config.description}
                 </p>
             )}

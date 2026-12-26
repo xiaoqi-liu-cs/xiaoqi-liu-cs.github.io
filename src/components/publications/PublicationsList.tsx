@@ -40,10 +40,9 @@ const filterStyle = (active: boolean, background = true) => cn(
 interface PublicationsListProps {
     config: PublicationPageConfig;
     publications: Publication[];
-    embedded?: boolean;
 }
 
-export default function PublicationsList({ config, publications, embedded = false }: PublicationsListProps) {
+export default function PublicationsList({ config, publications }: PublicationsListProps) {
     const messages = useMessages();
     const [filters, setFilters] = useState<Partial<Record<Filter, string>>>({});
     const [expandedBibtexId, setExpandedBibtexId] = useState<string | null>(null);
@@ -95,7 +94,7 @@ export default function PublicationsList({ config, publications, embedded = fals
             style={{ animationDelay: '0.4s' }}
         >
             <div className="mb-8">
-                <h1 className={`${embedded ? "text-2xl" : "text-4xl"} font-serif font-bold text-primary mb-4`}>{config.title}</h1>
+                <h1 className="text-4xl font-serif font-bold text-primary mb-4">{config.title}</h1>
                 {config.description && (
                     <p className="text-sm text-neutral-500">
                         {config.description}
@@ -146,17 +145,11 @@ export default function PublicationsList({ config, publications, embedded = fals
                                 </div>
                             )}
                             <div className="flex-grow">
-                                <h2 className={`${embedded ? "text-lg" : "text-xl"} font-semibold text-primary mb-2 leading-tight`}>
+                                <h2 className="text-xl font-semibold text-primary mb-2 leading-tight">
                                     <FormattedBibTeXText nodes={pub.titleNodes} fallback={pub.title} />
                                 </h2>
-                                <PublicationAuthors authors={pub.authors} className={embedded ? "text-sm" : "text-base"} />
-                                <PublicationVenue pub={pub}>
-                                    {isFirstAuthor(pub) && (
-                                        <span className="px-2 py-0.5 rounded border border-neutral-300 text-xs text-neutral-600 whitespace-nowrap">
-                                            {messages.publications.firstAuthor}
-                                        </span>
-                                    )}
-                                </PublicationVenue>
+                                <PublicationAuthors authors={pub.authors} className="text-base" />
+                                <PublicationVenue pub={pub} />
 
                                 {pub.description && (
                                     <p className="text-sm text-neutral-600 dark:text-neutral-500 mb-4 line-clamp-3">

@@ -20,8 +20,6 @@ export interface CardItem {
     date?: string;
     content?: string;
     tags?: string[];
-    link?: string;
-    image?: string;
 }
 
 export interface CardPageConfig extends BasePageConfig {

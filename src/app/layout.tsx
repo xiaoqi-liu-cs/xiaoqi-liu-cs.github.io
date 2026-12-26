@@ -194,7 +194,6 @@ export default function RootLayout({
             <Navigation
               items={config.navigation}
               siteTitle={config.site.title}
-              enableOnePageMode={config.features.enable_one_page_mode}
               i18n={runtimeI18n}
               itemsByLocale={navigationByLocale}
               siteTitleByLocale={siteTitleByLocale}

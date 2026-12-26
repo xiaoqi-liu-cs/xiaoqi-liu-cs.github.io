@@ -5,7 +5,6 @@ export type Theme = 'light' | 'dark' | 'system';
 
 interface ThemeStore {
   theme: Theme;
-  setTheme: (theme: Theme) => void;
   toggleTheme: () => void; // toggles between light/dark (explicit override)
 }
 
@@ -14,10 +13,6 @@ export const useThemeStore = create<ThemeStore>()(
     (set, get) => ({
       // Default to system preference
       theme: 'system',
-      setTheme: (theme: Theme) => {
-        set({ theme });
-        updateTheme(theme);
-      },
       toggleTheme: () => {
         const newTheme = resolveTheme(get().theme) === 'dark' ? 'light' : 'dark';
         set({ theme: newTheme });

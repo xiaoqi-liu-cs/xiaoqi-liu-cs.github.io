@@ -1,4 +1,3 @@
-import { ReactNode } from 'react';
 import { Publication } from '@/types/publication';
 
 // Colors of the ranking tags, from the highest level to the lowest: red, blue, green, and gray for all others.
@@ -9,9 +8,9 @@ function rankColor(rank: string): string {
     return 'bg-[#64748b]';
 }
 
-// Venue of a paper, followed by its ranking tags such as CCF-A and by other tags (children).
+// Venue of a paper, followed by its ranking tags such as CCF-A.
 // short: "Very Large Data Bases (VLDB), 2027" becomes "VLDB 2027".
-export default function PublicationVenue({ pub, short, children }: { pub: Publication; short?: boolean; children?: ReactNode }) {
+export default function PublicationVenue({ pub, short }: { pub: Publication; short?: boolean }) {
     const venue = pub.venue || `${pub.journal || pub.conference}, ${pub.year}`;
 
     return (
@@ -23,7 +22,6 @@ export default function PublicationVenue({ pub, short, children }: { pub: Public
                         {rank}
                     </span>
                 ))}
-                {children}
             </span>
         </p>
     );

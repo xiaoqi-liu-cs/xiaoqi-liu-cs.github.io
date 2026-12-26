@@ -28,16 +28,16 @@ const markdownComponents = {
     ),
 };
 
-export default function CardPage({ config, embedded = false }: { config: CardPageConfig; embedded?: boolean }) {
+export default function CardPage({ config }: { config: CardPageConfig }) {
     return (
         <div
             className="animate-fade-up"
             style={{ animationDelay: '0.4s' }}
         >
-            <div className={embedded ? "mb-4" : "mb-8"}>
-                <h1 className={`${embedded ? "text-2xl" : "text-4xl"} font-serif font-bold text-primary mb-4`}>{config.title}</h1>
+            <div className="mb-8">
+                <h1 className="text-4xl font-serif font-bold text-primary mb-4">{config.title}</h1>
                 {config.description && (
-                    <div className={`${embedded ? "text-base" : "text-lg"} text-neutral-600 dark:text-neutral-500 max-w-2xl leading-relaxed`}>
+                    <div className="text-lg text-neutral-600 dark:text-neutral-500 max-w-2xl leading-relaxed">
                         <ReactMarkdown components={markdownComponents}>
                             {config.description}
                         </ReactMarkdown>
@@ -45,15 +45,15 @@ export default function CardPage({ config, embedded = false }: { config: CardPag
                 )}
             </div>
 
-            <div className={`grid ${embedded ? "gap-4" : "gap-6"}`}>
+            <div className="grid gap-6">
                 {config.items.map((item, index) => (
                     <div
                         key={index}
                         style={{ animationDuration: '0.4s', animationDelay: `${0.1 * index}s` }}
-                        className={`animate-fade-up bg-white dark:bg-neutral-900 ${embedded ? "p-4" : "p-6"} rounded-xl shadow-sm border border-neutral-200 dark:border-neutral-800`}
+                        className="animate-fade-up bg-white dark:bg-neutral-900 p-6 rounded-xl shadow-sm border border-neutral-200 dark:border-neutral-800"
                     >
                         <div className="flex justify-between items-start mb-2">
-                            <h2 className={`${embedded ? "text-lg" : "text-xl"} font-semibold text-primary`}>{item.title}</h2>
+                            <h2 className="text-xl font-semibold text-primary">{item.title}</h2>
                             {item.date && (
                                 <span className="text-sm text-neutral-600 font-medium bg-neutral-100 dark:bg-neutral-800 px-2 py-1 rounded">
                                     {item.date}
@@ -61,10 +61,10 @@ export default function CardPage({ config, embedded = false }: { config: CardPag
                             )}
                         </div>
                         {item.subtitle && (
-                            <p className={`${embedded ? "text-sm" : "text-base"} text-accent font-medium mb-3`}>{item.subtitle}</p>
+                            <p className="text-base text-accent font-medium mb-3">{item.subtitle}</p>
                         )}
                         {item.content && (
-                            <div className={`${embedded ? "text-sm" : "text-base"} text-neutral-600 dark:text-neutral-500 leading-relaxed`}>
+                            <div className="text-base text-neutral-600 dark:text-neutral-500 leading-relaxed">
                                 <ReactMarkdown components={markdownComponents}>
                                     {item.content}
                                 </ReactMarkdown>

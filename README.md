@@ -31,11 +31,10 @@ The photo, the CVs (`cv.pdf` and `cv-zh.pdf`), and all figures are in `public/`.
 
 ## Publish
 
-1. Create a public GitHub repository named `<username>.github.io`.
-2. In the repository, open *Settings → Pages* and set *Source* to *GitHub Actions*.
-3. Push this folder to the `main` branch.
+Push to the `main` branch. GitHub Actions builds the site and updates https://xiaoqi-liu-cs.github.io after a few minutes.
 
-The site appears at `https://<username>.github.io` after a few minutes. Every later push to `main` updates it.
+In *Settings → Pages* of the repository, *Source* must be *GitHub Actions*. With *Deploy from a branch*, GitHub also
+publishes this README, which can replace the site.
 
 ## Turn on the visitor map
 
