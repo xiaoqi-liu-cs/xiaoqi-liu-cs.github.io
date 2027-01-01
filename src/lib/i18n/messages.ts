@@ -88,7 +88,7 @@ const en: LocaleMessages = {
   visitors: {
     title: 'Visitors',
     mapLabel: 'World map with a dot for each country or region that visited this site',
-    total: '{visits} visits from {places} countries and regions.',
+    total: 'Visits: {visits}. Countries and regions: {places}.',
   },
   notFound: {
     title: 'Page not found',

@@ -20,12 +20,17 @@ export default function VisitorMap({ code, token }: VisitorMapProps) {
 
     useEffect(() => {
         if (!code || !token) return;
-        fetch(`https://${code}.goatcounter.com/api/v0/stats/locations?start=2026-12-01T00:00:00Z&limit=100`, {
-            headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
-        })
-            .then((response) => (response.ok ? response.json() : Promise.reject(new Error(`status ${response.status}`))))
+        const load = async (): Promise<{ stats: Visits | null }> => {
+            const response = await fetch(`https://${code}.goatcounter.com/api/v0/stats/locations?start=2026-12-01T00:00:00Z&limit=100`, {
+                headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
+            });
+            if (!response.ok) throw new Error(`status ${response.status}`);
+            return response.json();
+        };
+        load()
+            .catch(load) // GoatCounter answers the first request of a day with 404, so try once more
             // Visits from an unknown place have no position on the map
-            .then(({ stats }: { stats: Visits | null }) => setVisits((stats ?? []).filter(({ id }) => id in positions)))
+            .then(({ stats }) => setVisits((stats ?? []).filter(({ id }) => id in positions)))
             .catch((error) => console.warn('No visitor map, GoatCounter did not answer:', error));
     }, [code, token]);
 
