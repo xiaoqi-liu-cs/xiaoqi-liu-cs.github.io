@@ -178,13 +178,18 @@ export default function RootLayout({
             `,
           }}
         />
+        {/* Count the visit for the visitor map. GoatCounter's own script is blocked in mainland China, so it is not used. */}
         {config.site.goatcounter && (
           <script
-            async
-            data-goatcounter={`https://${config.site.goatcounter}.goatcounter.com/count`}
-            src="https://gc.zgo.at/count.v5.js"
-            crossOrigin="anonymous"
-            integrity="sha384-atnOLvQb9t+jTSipvd75X2yginT4PjVbqDdlJAmxMm+wYElFmeR6EmLP5bYeoRVQ"
+            dangerouslySetInnerHTML={{
+              __html: `
+                document.addEventListener('DOMContentLoaded', () => {
+                  if (navigator.webdriver || ['localhost', '127.0.0.1'].includes(location.hostname)) return;
+                  const visit = new URLSearchParams({ p: location.pathname, t: document.title, r: document.referrer });
+                  navigator.sendBeacon('https://${config.site.goatcounter}.goatcounter.com/count?' + visit);
+                });
+              `,
+            }}
           />
         )}
       </head>
