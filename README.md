@@ -24,7 +24,7 @@ The text is in `content/` (English) and `content_zh/` (Chinese). The site uses t
 | `research.md` | Research page; a new project is a new `##` section at the end |
 | `publications.bib` | Papers; the comment at the top explains the fields |
 | `rya.md` | Summary of Rya on the home page |
-| `teaching.toml`, `cv.md` | Teaching and CV pages |
+| `teaching.toml` | Teaching page |
 
 The photo, the CVs (`cv.pdf` and `cv-zh.pdf`), and all figures are in `public/`. The colors are at the top of
 `src/app/globals.css`. For a site in English only, set `enabled = false` under `[i18n]` in `content/config.toml`.

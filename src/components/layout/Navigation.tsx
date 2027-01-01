@@ -6,9 +6,10 @@ import { usePathname } from 'next/navigation';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Disclosure } from '@headlessui/react';
 import { Bars3Icon, XMarkIcon } from '@heroicons/react/24/outline';
-import { cn } from '@/lib/utils';
+import { cn, withBasePath } from '@/lib/utils';
 import { ThemeToggle } from '@/components/ui/ThemeToggle';
 import LanguageToggle from '@/components/ui/LanguageToggle';
+import PdfMenu from '@/components/ui/PdfMenu';
 import type { SiteConfig } from '@/lib/config';
 import { useLocale } from '@/lib/i18n/useLocale';
 import { useMessages } from '@/lib/i18n/useMessages';
@@ -71,6 +72,13 @@ export default function Navigation({
 
   // Title of the browser tab. It is not part of the metadata in layout.tsx, because it follows the language.
   const tabTitle = activeItem && activeItem.href !== '/' ? `${activeItem.title} | ${effectiveSiteTitle}` : effectiveSiteTitle;
+
+  // An entry of type "link" is a PDF with one version for each language, such as the CV
+  const pdfVersions = (target: string) =>
+    Object.entries(itemsByLocale ?? {}).map(([code, localizedItems]) => ({
+      label: i18n.labels[code],
+      href: withBasePath(localizedItems.find((item) => item.target === target)?.href ?? ''),
+    }));
 
   const measureIndicator = useCallback(() => {
     const container = navContainerRef.current;
@@ -161,6 +169,21 @@ export default function Navigation({
                         />
                       )}
                       {effectiveItems.map((item) => {
+                        if (item.type === 'link') {
+                          return (
+                            <div
+                              key={item.target}
+                              data-nav-href={item.href}
+                              onMouseEnter={() => setHoveredHref(item.href)}
+                              className={cn(
+                                'text-sm font-medium transition-colors duration-150',
+                                hoveredHref === item.href ? 'text-primary' : 'text-neutral-600'
+                              )}
+                            >
+                              <PdfMenu title={item.title} versions={pdfVersions(item.target)} />
+                            </div>
+                          );
+                        }
                         return (
                           <Link
                             key={item.target}
@@ -226,19 +249,36 @@ export default function Navigation({
                           animate={{ opacity: 1, x: 0 }}
                           transition={{ delay: index * 0.1 }}
                         >
-                          <Disclosure.Button
-                            as={Link}
-                            href={item.href}
-                            prefetch={true}
-                            className={cn(
-                              'block px-3 py-2 rounded-md text-base font-medium transition-all duration-200',
-                              isItemActive(item)
-                                ? 'text-primary bg-accent/10 border-l-4 border-accent'
-                                : 'text-neutral-600 hover:text-primary hover:bg-neutral-50'
-                            )}
-                          >
-                            {item.title}
-                          </Disclosure.Button>
+                          {item.type === 'link' ? (
+                            <div className="flex items-center gap-2 px-3 text-base font-medium text-neutral-600">
+                              <span className="mr-2">{item.title}</span>
+                              {pdfVersions(item.target).map(({ label, href }) => (
+                                <a
+                                  key={href}
+                                  href={href}
+                                  target="_blank"
+                                  onClick={() => close()}
+                                  className="px-3 py-2 rounded-md text-accent bg-accent/10"
+                                >
+                                  {label}
+                                </a>
+                              ))}
+                            </div>
+                          ) : (
+                            <Disclosure.Button
+                              as={Link}
+                              href={item.href}
+                              prefetch={true}
+                              className={cn(
+                                'block px-3 py-2 rounded-md text-base font-medium transition-all duration-200',
+                                isItemActive(item)
+                                  ? 'text-primary bg-accent/10 border-l-4 border-accent'
+                                  : 'text-neutral-600 hover:text-primary hover:bg-neutral-50'
+                              )}
+                            >
+                              {item.title}
+                            </Disclosure.Button>
+                          )}
                         </motion.div>
                       );
                     })}

@@ -70,8 +70,9 @@ type = "page"
 target = "teaching"
 href = "/teaching"
 
+# Type "link" is a PDF in public/. The menu offers the PDF of each language.
 [[navigation]]
 title = "CV"
-type = "page"
+type = "link"
 target = "cv"
-href = "/cv"
+href = "/cv.pdf"

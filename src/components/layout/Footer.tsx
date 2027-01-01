@@ -36,7 +36,7 @@ export default function Footer({ lastUpdated, lastUpdatedByLocale, defaultLocale
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
         <div className="flex flex-col sm:flex-row justify-between items-center gap-2">
           <p className="text-xs text-neutral-500">
-            {messages.footer.lastUpdated}: {resolvedLastUpdated}
+            {messages.footer.lastUpdated}{resolvedLastUpdated}
           </p>
           {/* Only on phones and tablets. The desktop version is scaled down there, so its link is larger. */}
           <button

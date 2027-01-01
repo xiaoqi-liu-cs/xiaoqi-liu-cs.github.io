@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="358" viewBox="0 0 600 358" font-family="Inter, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', Helvetica, Arial, sans-serif">
 <g transform="translate(210 7) scale(0.8333333333333334)" fill="none" stroke="#1e293b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"/><circle cx="12" cy="12" r="3"/></g>
-<text x="300" y="22" font-size="15" font-weight="600" fill="#1e293b" text-anchor="middle">攻击者看到的内容</text>
+<text x="315" y="22" font-size="15" font-weight="600" fill="#1e293b" text-anchor="middle">攻击者看到的内存访问</text>
 <rect x="1" y="38" width="293" height="286" rx="12" fill="white" stroke="#dbe3ee" stroke-width="1.5"/>
 <text x="147" y="65" font-size="16" font-weight="600" fill="#1e293b" text-anchor="middle">普通程序</text>
-<text x="147" y="86" font-size="13" font-weight="400" fill="#64748b" text-anchor="middle">为每位患者访问一个计数器</text>
+<text x="147" y="86" font-size="13" font-weight="400" fill="#64748b" text-anchor="middle">每处理一位患者，访问一个计数器</text>
 <text x="192" y="114" font-size="13" font-weight="400" fill="#64748b" text-anchor="middle">内存中的计数器</text>
 <rect x="11" y="120" width="273" height="36" rx="8" fill="#fff7ed" stroke="#d97706" stroke-width="1.5"/>
 <text x="23" y="143" font-size="14" font-weight="400" fill="#1e293b" text-anchor="start">患者 1</text>
@@ -23,10 +23,10 @@
 <rect x="106" y="240" width="53" height="24" rx="6" fill="#e8edf4"/>
 <rect x="165" y="240" width="53" height="24" rx="6" fill="#1f5fa8"/>
 <rect x="224" y="240" width="53" height="24" rx="6" fill="#e8edf4"/>
-<text x="147" y="304" font-size="15" font-weight="600" fill="#b45309" text-anchor="middle">患者 1 和患者 3 的病相同</text>
+<text x="147" y="304" font-size="15" font-weight="600" fill="#b45309" text-anchor="middle">患者 1 和患者 3 得了同一种病</text>
 <rect x="306" y="38" width="293" height="286" rx="12" fill="white" stroke="#dbe3ee" stroke-width="1.5"/>
 <text x="452" y="65" font-size="16" font-weight="600" fill="#1e293b" text-anchor="middle">不经意程序</text>
-<text x="452" y="86" font-size="13" font-weight="400" fill="#64748b" text-anchor="middle">为每位患者访问全部计数器</text>
+<text x="452" y="86" font-size="13" font-weight="400" fill="#64748b" text-anchor="middle">每处理一位患者，访问全部计数器</text>
 <text x="497" y="114" font-size="13" font-weight="400" fill="#64748b" text-anchor="middle">内存中的计数器</text>
 <text x="328" y="143" font-size="14" font-weight="400" fill="#1e293b" text-anchor="start">患者 1</text>
 <rect x="411" y="126" width="53" height="24" rx="6" fill="#1f5fa8"/>
@@ -46,7 +46,7 @@
 <rect x="529" y="240" width="53" height="24" rx="6" fill="#1f5fa8"/>
 <text x="452" y="304" font-size="15" font-weight="600" fill="#047857" text-anchor="middle">所有患者看起来都一样</text>
 <rect x="216" y="338" width="20" height="12" rx="3" fill="#1f5fa8"/>
-<text x="242" y="349" font-size="13" font-weight="400" fill="#64748b" text-anchor="start">被访问</text>
+<text x="242" y="349" font-size="13" font-weight="400" fill="#64748b" text-anchor="start">访问</text>
 <rect x="304" y="338" width="20" height="12" rx="3" fill="#e8edf4"/>
-<text x="330" y="349" font-size="13" font-weight="400" fill="#64748b" text-anchor="start">未被访问</text>
+<text x="330" y="349" font-size="13" font-weight="400" fill="#64748b" text-anchor="start">未访问</text>
 </svg>

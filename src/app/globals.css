@@ -162,27 +162,6 @@ html[data-locale-pending] body {
   }
 }
 
-/* Entry of the CV page, in Markdown "**title** *date*\" and the institution in the next line.
-   The date stands at the right edge, on a phone below the title. */
-.text-page p > strong:first-child + em {
-  float: right;
-  font-size: 0.875rem;
-  font-style: normal;
-  line-height: 1.625rem;
-  color: var(--neutral-500);
-}
-
-@media (max-width: 639px) {
-  .text-page p > strong:first-child + em {
-    display: block;
-    float: none;
-  }
-
-  .text-page p > strong:first-child + em + br {
-    display: none;
-  }
-}
-
 /* Custom scrollbar */
 ::-webkit-scrollbar {
   width: 8px;

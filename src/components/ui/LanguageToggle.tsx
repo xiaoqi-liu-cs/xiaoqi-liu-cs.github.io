@@ -1,8 +1,8 @@
 'use client';
 
-import { useEffect, useRef, useState } from 'react';
 import { motion } from 'framer-motion';
 import { LanguageIcon, ChevronDownIcon } from '@heroicons/react/24/outline';
+import { useDropdown } from '@/lib/useDropdown';
 import { cn } from '@/lib/utils';
 import { useLocale } from '@/lib/i18n/useLocale';
 import { useLocaleStore } from '@/lib/stores/localeStore';
@@ -15,27 +15,7 @@ interface LanguageToggleProps {
 export default function LanguageToggle({ i18n }: LanguageToggleProps) {
   const locale = useLocale();
   const setLocale = useLocaleStore((state) => state.setLocale);
-  const [isOpen, setIsOpen] = useState(false);
-  const containerRef = useRef<HTMLDivElement>(null);
-
-  // A click outside of the menu or Escape closes it
-  useEffect(() => {
-    if (!isOpen) return;
-
-    const handlePointerDown = (event: PointerEvent) => {
-      if (!containerRef.current?.contains(event.target as Node)) setIsOpen(false);
-    };
-    const handleKeyDown = (event: KeyboardEvent) => {
-      if (event.key === 'Escape') setIsOpen(false);
-    };
-
-    document.addEventListener('pointerdown', handlePointerDown);
-    document.addEventListener('keydown', handleKeyDown);
-    return () => {
-      document.removeEventListener('pointerdown', handlePointerDown);
-      document.removeEventListener('keydown', handleKeyDown);
-    };
-  }, [isOpen]);
+  const { containerRef, isOpen, setIsOpen } = useDropdown();
 
   if (!i18n.enabled || !i18n.switcher || i18n.locales.length <= 1) {
     return null;

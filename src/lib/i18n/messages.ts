@@ -95,7 +95,7 @@ const en: LocaleMessages = {
     backHome: 'Back to the home page',
   },
   footer: {
-    lastUpdated: 'Last updated',
+    lastUpdated: 'Last updated: ',
     desktopVersion: 'Desktop version',
     mobileVersion: 'Mobile version',
     builtWithPrism: 'Built with PRISM',
@@ -111,14 +111,14 @@ const zh: LocaleMessages = {
     openMainMenu: '打开主菜单',
   },
   theme: {
-    toggle: '切换浅色和深色',
+    toggle: '切换浅色/深色模式',
   },
   profile: {
     email: '邮箱',
-    click: '点击',
+    click: '点击固定',
     send: '发送',
     sendEmail: '发送邮件',
-    researchInterests: '研究兴趣',
+    researchInterests: '研究方向',
   },
   home: {
     about: '关于我',
@@ -140,17 +140,17 @@ const zh: LocaleMessages = {
   visitors: {
     title: '访客',
     mapLabel: '世界地图，每个访问过本站的国家或地区用一个圆点表示',
-    total: '来自 {places} 个国家和地区的 {visits} 次访问。',
+    total: '共 {visits} 次访问，来自 {places} 个国家和地区。',
   },
   notFound: {
     title: '页面不存在',
     backHome: '返回首页',
   },
   footer: {
-    lastUpdated: '最近更新',
+    lastUpdated: '最近更新：',
     desktopVersion: '电脑版',
     mobileVersion: '手机版',
-    builtWithPrism: '由 PRISM 构建',
+    builtWithPrism: '基于 PRISM 模板搭建',
   },
 };
 
